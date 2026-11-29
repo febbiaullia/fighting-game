@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Dojo — two-player fighting game</title>
+<style>
+  html, body { margin: 0; min-height: 100%; background: #070a1f; color: #dfe6ff; font-family: system-ui, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 18px 12px 26px; text-align: center; }
+  h1 { margin: 4px 0 10px; font-size: 26px; letter-spacing: 3px; color: #19d3e6; text-shadow: 0 0 14px rgba(25,211,230,.55); }
+  #game { width: 960px; max-width: 100%; height: auto; display: block; margin: 0 auto; border: 2px solid #2a2f5e; border-radius: 10px; box-shadow: 0 0 32px rgba(255,79,163,.22); background: #0a0e2a; }
+  .help { margin: 14px auto 0; max-width: 860px; font-size: 14px; line-height: 1.65; color: #aab6e8; }
+  .help b { color: #ffffff; }
+  .p1 { color: #19d3e6; } .p2 { color: #ff4fa3; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<main>
+  <h1>NEON DOJO</h1>
+  <canvas id="game" width="960" height="540" aria-label="Neon Dojo: a two-player fighting game. Best of 3 rounds, local keyboard play or versus AI."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+  <p class="help">
+    <b>Best of 3 rounds.</b> Press <b>1</b> for versus AI or <b>2</b> for two players, then <b>Enter</b> to start.
+    Fill the special meter to 50 to unlock the special strike.<br>
+    <span class="p1"><b>Player 1 (Kai):</b></span> A/D move · W jump · S block · F light · G heavy · H special<br>
+    <span class="p2"><b>Player 2 (Ren):</b></span> ←/→ move · ↑ jump · ↓ block · K light · L heavy · ; special
+  </p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
